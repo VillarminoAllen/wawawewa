@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Portal | Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <img src="img/FullLogo.jpg" alt="Brand Logo" class="loader-logo">
+        <div class="loading-bar-container">
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <div class="auth-container">
+            <div class="auth-card">
+
+                <!-- LOGIN FORM -->
+                <form id="login-form" class="auth-form" onsubmit="handleLogin(event)">
+                    <h2>Welcome Back</h2>
+
+                    <div class="input-wrap">
+                        <input
+                            id="login-email"
+                            type="email"
+                            placeholder="Email Address"
+                            autocomplete="email"
+                        />
+                    </div>
+
+                    <div class="input-wrap">
+                        <input
+                            id="login-password"
+                            type="password"
+                            placeholder="Password"
+                        />
+                        <span class="eye-btn" onclick="togglePassword('login-password', this)">👁️</span>
+                    </div>
+
+                    <div class="remember-row">
+                        <label class="remember-label">
+                            <input type="checkbox" id="remember-me"/> Remember me
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Enter Portal</button>
+
+                    <p class="toggle-text">
+                        Don't have an account?
+                        <span onclick="switchTab('signup')">Sign Up</span>
+                    </p>
+                </form>
+
+                <!-- SIGNUP FORM -->
+                <form id="signup-form" class="auth-form hidden" onsubmit="handleSignup(event)">
+                    <h2>Create Account</h2>
+
+                    <div class="input-wrap">
+                        <input
+                            id="signup-name"
+                            type="text"
+                            placeholder="Full Name"
+                        />
+                    </div>
+
+                    <div class="input-wrap">
+                        <input
+                            id="signup-email"
+                            type="email"
+                            placeholder="Email Address"
+                        />
+                    </div>
+
+                    <div class="input-wrap">
+                        <input
+                            id="signup-password"
+                            type="password"
+                            placeholder="Create Password"
+                        />
+                        <span class="eye-btn" onclick="togglePassword('signup-password', this)">👁️</span>
+                    </div>
+
+                    <!-- Password Strength Bar -->
+                    <div class="strength-bar-wrap">
+                        <div class="strength-bar">
+                            <div id="strength-fill"></div>
+                        </div>
+                        <span id="strength-label"></span>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Get Started</button>
+
+                    <p class="toggle-text">
+                        Already have an account?
+                        <span onclick="switchTab('login')">Log In</span>
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

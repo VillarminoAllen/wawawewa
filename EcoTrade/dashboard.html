@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrade - User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+</head>
+<body class="dashboard-page">
+
+    <aside class="sidebar">
+        <div class="logo">♻️ Eco<span>Trade</span></div>
+        <nav class="nav-section">
+            <a href="#" class="nav-item active">
+                <ion-icon name="grid-outline"></ion-icon> <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item">
+                <ion-icon name="pricetags-outline"></ion-icon> <span>Waste Pricing</span>
+            </a>
+            <a href="#" class="nav-item">
+                <ion-icon name="map-outline"></ion-icon> <span>Nearest Shops</span>
+            </a>
+            <a href="#" class="nav-item">
+                <ion-icon name="receipt-outline"></ion-icon> <span>My Sales</span>
+            </a>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <header class="topbar-left">
+            <h1>Good morning, Juan 👋</h1>
+            <p>Find the best prices and nearest shops today.</p>
+        </header>
+
+        <div class="user-grid">
+            <div class="left-col">
+                <section class="pricing-card">
+                    <h3 class="card-title">Current Waste Prices</h3>
+                    <div class="price-grid">
+                        <div class="price-tile">
+                            <span class="material">PET Plastic</span>
+                            <span class="price">₱12.50</span>
+                        </div>
+                        <div class="price-tile">
+                            <span class="material">Scrap Metal</span>
+                            <span class="price">₱28.00</span>
+                        </div>
+                        <div class="price-tile">
+                            <span class="material">Cardboard</span>
+                            <span class="price">₱5.00</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="map-container" style="margin-top: 24px;">
+                    <div class="map-placeholder">
+                        <ion-icon name="location" class="map-icon-trigger"></ion-icon>
+                        <p>Loading interactive map...</p>
+                        <button class="view-btn" style="margin-top:10px;">Enable Location</button>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="shop-list-container">
+                <h3 class="card-title" style="margin-bottom: 15px;">Nearby Junkshops</h3>
+                
+                <div class="shop-card">
+                    <span class="shop-name">Green Recycle Hub</span>
+                    <span class="shop-meta">0.8 km away • <span style="color:var(--accent)">Open now</span></span>
+                </div>
+
+                <div class="shop-card">
+                    <span class="shop-name">Metro Scrap Center</span>
+                    <span class="shop-meta">1.5 km away • Closes 5PM</span>
+                </div>
+
+                <div class="shop-card">
+                    <span class="shop-name">Davao Eco-Waste</span>
+                    <span class="shop-meta">2.3 km away • Open now</span>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>
